@@ -3,7 +3,7 @@
 ---
 ## 👨🏽‍💻 Quelques mots me concernant
 
-Développeur FRONTEND depuis maintenant 6 ans. Je suis un passionné d’astronomie qui a fini dans le monde de la tech et du développement.
+Développeur FRONTEND depuis maintenant 11 ans. Je suis un passionné d’astronomie qui a fini dans le monde de la tech et du développement.
 
 ---
 
