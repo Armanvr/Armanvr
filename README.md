@@ -19,5 +19,5 @@ En tant que développeur FRONTEND, les défis que j’apprécie sont variés com
 
 ## 🔗 Mes liens utiles
 
-- Mon [CV](CV.md)
+- Mon [CV](CV - A4.png)
 - Mon [Linkedin](https://www.linkedin.com/in/armann-ozturk)
