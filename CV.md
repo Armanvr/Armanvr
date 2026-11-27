@@ -1,2 +1,0 @@
-
-![CV](assets/resume.png)
